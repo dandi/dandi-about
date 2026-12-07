@@ -230,4 +230,5 @@ module:
 
 services:
   googleAnalytics:
-    ID: G-YFX0BFPME2
+    # Set at deploy time from HUGO_SERVICES_GOOGLEANALYTICS_ID.
+    ID: ""
