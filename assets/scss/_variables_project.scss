@@ -71,10 +71,21 @@ $footer-color: $dandi-ink-soft;
         }
     }
 
+    // Docsy's navbar uses Bootstrap's dark theme, which turns the
+    // focused search box dark
     .td-search__input {
         border: 1px solid rgba(0, 0, 0, 0.1) !important;
         color: $navbar-color !important;
+
+        &:focus {
+            background-color: #fff !important;
+        }
     }
+}
+
+// Line between search results
+.td-offline-search-results .mt-4:not(:last-child) {
+    border-bottom: 1px solid $dandi-divider;
 }
 
 // Override footer styles
