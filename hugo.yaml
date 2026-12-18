@@ -230,4 +230,4 @@ module:
 
 services:
   googleAnalytics:
-    ID: G-YFX0BFPME2
+    ID: ""
