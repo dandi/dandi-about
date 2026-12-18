@@ -1,3 +1,57 @@
+- date: 2027 07 19-24
+  headline: >-
+    Applications are open (until January 29, 2027) for the
+    <a href="https://neurodata-ai.org/events/2027/">NeuroData AI Summer School 2027</a>
+    at the HHMI Janelia Research Campus, where teams analyze NWB data from the DANDI Archive.
+
+- date: 2027 03 11
+  headline: >-
+    <a href="https://www.cosyne.org/tutorials">LLM Agents for Neural Data Analysis</a>
+    tutorial at COSYNE 2027 (Montreal), including finding and reusing NWB data on DANDI.
+
+- date: 2026 11 15-18
+  headline: >-
+    DANDI exhibit booth at
+    <a href="https://www.sfn.org/meetings/neuroscience-2026">SfN Neuroscience 2026</a>
+    in Washington, D.C.
+
+- date: 2026 08 05
+  headline: >-
+    <a href="https://github.com/dandi/dandi-archive/releases/tag/v1.0.0">DANDI Archive 1.0</a>
+    released, with advanced search and release notes for published Dandiset versions.
+
+- date: 2026 07 12-17
+  headline: >-
+    <a href="https://nwb.org/events/hck26-2026-janelia-ndrh/">NeuroDataReHack 2026</a>
+    at the HHMI Janelia Research Campus
+
+- date: 2026 03 12
+  headline: >-
+    <a href="https://nwb.org/events/cosyne-2026/">NWB and DANDI Tutorial</a>
+    at the COSYNE 2026 Conference (Lisbon)
+
+- date: 2025 11 16-19
+  headline: >-
+    DANDI exhibit booth at
+    <a href="https://www.sfn.org/meetings/neuroscience-2025">SfN Neuroscience 2025</a>
+    in San Diego.
+
+- date: 2025 07 14-18
+  headline: >-
+    <a href="https://nwb.org/events/hck24-2025-janelia-ndrh/">NeuroDataReHack 2025</a>
+    at the HHMI Janelia Research Campus
+
+- date: 2025 04 09-11
+  headline: >-
+    <a href="https://alleninstitute.org/events/odin-symposium-2025">
+    Open Data In Neurophysiology (ODIN) Symposium 2025
+    </a> at the Allen Institute in Seattle
+
+- date: 2025 03 27
+  headline: >-
+    <a href="https://nwb.org/events/cosyne-2025/">NWB and DANDI Tutorial</a>
+    at the COSYNE 2025 Conference (Montreal)
+
 - date: 2024 07 08-12
   headline: >-
     <a href="https://neurodatawithoutborders.github.io/nwb_hackathons/HCK21_2024_Janelia_NDRH/">
